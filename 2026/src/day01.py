@@ -1,7 +1,8 @@
 from collections import Counter
 from math import prod
+from sys import argv
 
-with open("inp/ex01.txt", "r") as file:
+with open(argv[1], "r") as file:
     inp = Counter([int(x) for x in file]).most_common()
 
 pt1 = prod([key for key, _ in inp[:3]])
