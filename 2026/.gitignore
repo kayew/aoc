@@ -1,3 +1,9 @@
+*
+!*.*
+!*/
+
 day*.txt
 bb*.txt
 bigboy*.txt
+
+.venv
